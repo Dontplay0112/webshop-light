@@ -1,0 +1,25 @@
+# Python environments, bytecode, and build outputs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# WebShop data (directory or symlink), local caches, and runtime logs
+/data
+/.cache/
+user_session_logs/
+*_err_*.log
+*.hprof
+
+# Development tools and machine-local settings
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.swp
+.DS_Store
